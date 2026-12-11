@@ -1,154 +1,226 @@
-<!-- 
-  Hello 😊.
-
-  This template is designed and developed by Nisar Hassan Naqvi
-  for anyone to use for free or customize the way they like.
-
-  Github Repo: https://github.com/nisarhassan12/portfolio-template/
-  My Website: https://nisar.dev
-
-  For business & inquires, contact me => syednisarhassan12@gmail.com
--->
-
-<!--
-  Follow the instructions written in comments to create your stunning portfolio
--->
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="shortcut icon" type="image/png" href="./images/favicon.png" />
 
-  <!-- Put your site title here -->
-  <title>
-   Power BI 
-  </title>
+  <title>Dashboards em Power BI | João Pedro Coelho de Sousa</title>
+  <meta
+    name="description"
+    content="Galeria interativa de dashboards em Power BI desenvolvidos por João Pedro Coelho de Sousa: análise financeira, faturas inadimplentes, indicadores de RH e perfil de clientes bancários."
+  />
+  <meta
+    name="keywords"
+    content="Power BI, Dashboards Interativos, DAX, Power Query, Análise Financeira, People Analytics, Inadimplência, João Pedro Coelho de Sousa"
+  />
+  <link rel="canonical" href="https://joaopedrocoelhosousa.com.br/PowerBI.html" />
+  <link rel="alternate" hreflang="pt-BR" href="https://joaopedrocoelhosousa.com.br/PowerBI.html" />
+  <link rel="alternate" hreflang="en" href="https://joaopedrocoelhosousa.com.br/PowerBI(EN).html" />
 
-  <meta name="description" content="Add small description of yourslef.">
-  <!-- Add some coding keywords below, Ex: (React, CSS etc) -->
-  <meta name="keywords" content="Put your name, skills and some coding keywords" />
-  <link rel="stylesheet" href="index.css" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Dashboards em Power BI | João Pedro Coelho de Sousa" />
+  <meta
+    property="og:description"
+    content="Explore relatórios interativos completos em Power BI diretamente no navegador."
+  />
+  <meta property="og:url" content="https://joaopedrocoelhosousa.com.br/PowerBI.html" />
+  <meta property="og:image" content="https://joaopedrocoelhosousa.com.br/images/Dashboard4.png" />
+
+  <link rel="stylesheet" type="text/css" href="./index.css" />
 </head>
 
 <body>
-
   <!-- ***** Header ***** -->
 
   <header class="header" role="banner" id="top">
     <div class="row">
-      <nav class="nav" role="navigation">
+      <nav class="nav" role="navigation" aria-label="Navegação principal">
         <ul class="nav__items">
-          <li class="nav__item">
-            <a href="./index.html" class="nav__link">Voltar</a>
-          </li>
+          <li class="nav__item"><a href="./index.html" class="nav__link">&larr; Voltar</a></li>
           <li class="nav__item"><a href="#work" class="nav__link">Relatórios</a></li>
-          <li class="nav__item">
-            <a href="#about" class="nav__link">Sobre</a>
-          </li>
-          <li class="nav__item">
-            <a href="#contact" class="nav__link">Contato</a>
-          </li>
-          <li class="nav__item">
-            <a href="./PowerBI(EN).html" class="nav__link">PT-BR</a>
+          <li class="nav__item"><a href="#about" class="nav__link">Sobre</a></li>
+          <li class="nav__item"><a href="#contact" class="nav__link">Contato</a></li>
+          <li class="nav__item nav__lang" aria-label="Seletor de idioma">
+            <a href="./PowerBI.html" class="nav__link nav__link--active" aria-current="page">PT</a>
+            <span class="nav__lang-sep" aria-hidden="true">|</span>
+            <a href="./PowerBI(EN).html" class="nav__link" hreflang="en" lang="en">EN</a>
           </li>
         </ul>
       </nav>
     </div>
+
     <div class="header__text-box row">
       <div class="header__text">
         <h1 class="heading-primary">
-          <!-- Replace the following name with your name -->
           <span>Power BI</span>
         </h1>
-        <!-- Put a small paragraph about yourself -->
-        <p>A ferramenta mais poderosa para relatórios interativos</p>
-        <a href="#contact" class="btn btn--pink">Entre em Contato!</a>
+        <p>Relatórios interativos para transformar dados brutos em decisões claras</p>
+        <div class="header__actions">
+          <a href="#work" class="btn btn--pink">Explorar Relatórios</a>
+          <a href="#contact" class="btn">Entre em Contato!</a>
+        </div>
       </div>
     </div>
   </header>
 
   <main role="main">
-
-    <!-- ***** Work ***** -->
+    <!-- ***** Reports Gallery ***** -->
 
     <section class="work" id="work">
       <div class="row">
-        <h2>Relatórios</h2>
+        <h2>Relatórios Interativos</h2>
+        <p class="work__intro">
+          Todos os dashboards abaixo podem ser filtrados e explorados diretamente nesta página ou abertos em tela cheia.
+        </p>
+
         <div class="work__boxes">
-
-          <!-- Each div with the work__box class is a project. -->
-
+          <!-- Report 1: Faturas -->
           <div class="work__box">
             <div class="work__text">
-              <h3> Faturas</h3>
+              <span class="work__tag">Setor Imobiliário · Cobrança</span>
+              <h3>Faturas e Inadimplência</h3>
               <p>
-                Relatório apresentando faturas de clientes inadimplentes de uma construtora.
+                Relatório gerencial acompanhando faturas vencidas de clientes de uma construtora por empreendimento, torre, tipo de parcela (entrada, anual, financiamento, mensal e juros de obra) e estágio de cobrança (jurídica, parceiro e faixas de atraso).
               </p>
+              <ul class="work__list">
+                <li>Power BI</li>
+                <li>DAX</li>
+                <li>Contas a Receber</li>
+              </ul>
               <div class="work__links">
-                <a href="https://app.powerbi.com/view?r=eyJrIjoiMjVmODVlMzEtYjJmZS00OGRkLWE4M2MtMTBlNGU2NTk2YzVmIiwidCI6ImYyYjc1NDM3LTJkMmMtNDVmOC04NDBkLTk5MmZlZWYxM2Y1YSJ9" target="_blank" class="link__text">
-                  Veja mais <span>&rarr;</span>
-                </a>
-               </div>
-            </div>
-            <div class="work__image-box">
-              <iframe title="faturas" width="600" height="373.5" src="https://app.powerbi.com/view?r=eyJrIjoiMjVmODVlMzEtYjJmZS00OGRkLWE4M2MtMTBlNGU2NTk2YzVmIiwidCI6ImYyYjc1NDM3LTJkMmMtNDVmOC04NDBkLTk5MmZlZWYxM2Y1YSJ9" frameborder="0" allowFullScreen="true"></iframe>
-            </div>
-          </div>
-          
-          <div class="work__box">
-            <div class="work__text">
-              <h3> Balanço geral</h3>
-              <p>
-                Balanço geral, apresentando despesas e receita, destacando os principais componentes.
-              </p>
-              <div class="work__links">
-                <a href="https://app.powerbi.com/view?r=eyJrIjoiNTgxNWVjYmQtMzdkMS00ODBmLWI3NTktOTNiZTM2ZmU4YmY0IiwidCI6ImYyYjc1NDM3LTJkMmMtNDVmOC04NDBkLTk5MmZlZWYxM2Y1YSJ9" target="_blank" class="link__text">
-                  Veja mais <span>&rarr;</span>
-                </a>
-               </div>
-            </div>
-            <div class="work__image-box">
-              <iframe title="analise financeira" width="600" height="373.5" src="https://app.powerbi.com/view?r=eyJrIjoiNTgxNWVjYmQtMzdkMS00ODBmLWI3NTktOTNiZTM2ZmU4YmY0IiwidCI6ImYyYjc1NDM3LTJkMmMtNDVmOC04NDBkLTk5MmZlZWYxM2Y1YSJ9" frameborder="0" allowFullScreen="true"></iframe>
-            </div>
-          </div>
-
-          <div class="work__box">
-            <div class="work__text">
-              <h3>Dashborad RH</h3>
-              <p>
-                  Dashboard de RH que apresenta quantidade de funcionários separados 
-                  por gênero, setor, envolvimento nas atividades da empresa e 
-                  disponibilidade para horas extras.
-              </p>
-              <div class="work__links">
-                <a href="https://app.powerbi.com/view?r=eyJrIjoiNzM1ZjY2ZjMtNzM3ZS00N2Y1LTlkYWYtYjcyZTZhNTVlMjA3IiwidCI6ImYyYjc1NDM3LTJkMmMtNDVmOC04NDBkLTk5MmZlZWYxM2Y1YSJ9" class="link__text">
-                  Veja mais <span>&rarr;</span>
+                <a
+                  href="https://app.powerbi.com/view?r=eyJrIjoiMjVmODVlMzEtYjJmZS00OGRkLWE4M2MtMTBlNGU2NTk2YzVmIiwidCI6ImYyYjc1NDM3LTJkMmMtNDVmOC04NDBkLTk5MmZlZWYxM2Y1YSJ9"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="link__text"
+                >
+                  Abrir em tela cheia <span>&rarr;</span>
                 </a>
               </div>
             </div>
             <div class="work__image-box">
-              <img src="./images/Dashboard2.png" class="work__image" alt="Project 1" />
+              <div class="work__embed">
+                <iframe
+                  title="Relatório Power BI — Faturas de Clientes Inadimplentes"
+                  src="https://app.powerbi.com/view?r=eyJrIjoiMjVmODVlMzEtYjJmZS00OGRkLWE4M2MtMTBlNGU2NTk2YzVmIiwidCI6ImYyYjc1NDM3LTJkMmMtNDVmOC04NDBkLTk5MmZlZWYxM2Y1YSJ9"
+                  loading="lazy"
+                  allowfullscreen
+                ></iframe>
+              </div>
             </div>
           </div>
 
+          <!-- Report 2: Balanço Geral -->
           <div class="work__box">
             <div class="work__text">
-              <h3>Análise de clientes</h3>
+              <span class="work__tag">Gestão Financeira · KPIs</span>
+              <h3>Balanço Geral</h3>
               <p>
-                  Dashboard ficticio focado em apresentar a distribuição de clientes de um banco entre estado civil
-                  e tipo de fidelidade, apresentando também uma distribuição do limite de crédito médio por idade.
+                Visão financeira consolidada apresentando receitas, despesas, margem de lucro e análise dos principais componentes de gastos por ano e segmento.
               </p>
+              <ul class="work__list">
+                <li>Power BI</li>
+                <li>DAX</li>
+                <li>Power Query (M)</li>
+                <li>Key Influencers</li>
+              </ul>
               <div class="work__links">
-                <a href="https://app.powerbi.com/view?r=eyJrIjoiNTJjNGZjN2QtMTIzZS00MjdiLWJmZWYtOThlMzcxYzZiNzhhIiwidCI6ImYyYjc1NDM3LTJkMmMtNDVmOC04NDBkLTk5MmZlZWYxM2Y1YSJ9" class="link__text">
-                  Veja mais<span>&rarr;</span>
+                <a
+                  href="https://app.powerbi.com/view?r=eyJrIjoiNTgxNWVjYmQtMzdkMS00ODBmLWI3NTktOTNiZTM2ZmU4YmY0IiwidCI6ImYyYjc1NDM3LTJkMmMtNDVmOC04NDBkLTk5MmZlZWYxM2Y1YSJ9"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="link__text"
+                >
+                  Abrir em tela cheia <span>&rarr;</span>
                 </a>
               </div>
             </div>
             <div class="work__image-box">
-              <img src="./images/Dashboard1.png" class="work__image" alt="Project 3" />
+              <div class="work__embed">
+                <iframe
+                  title="Relatório Power BI — Balanço Geral e Análise Financeira"
+                  src="https://app.powerbi.com/view?r=eyJrIjoiNTgxNWVjYmQtMzdkMS00ODBmLWI3NTktOTNiZTM2ZmU4YmY0IiwidCI6ImYyYjc1NDM3LTJkMmMtNDVmOC04NDBkLTk5MmZlZWYxM2Y1YSJ9"
+                  loading="lazy"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+          </div>
+
+          <!-- Report 3: Dashboard de RH -->
+          <div class="work__box">
+            <div class="work__text">
+              <span class="work__tag">People Analytics · RH</span>
+              <h3>Dashboard de RH</h3>
+              <p>
+                Painel de Recursos Humanos apresentando a distribuição de colaboradores por gênero, cargo, média salarial, experiência, envolvimento nas atividades da empresa e disponibilidade para horas extras.
+              </p>
+              <ul class="work__list">
+                <li>Power BI</li>
+                <li>DAX</li>
+                <li>KPIs de RH</li>
+                <li>Filtros Dinâmicos</li>
+              </ul>
+              <div class="work__links">
+                <a
+                  href="https://app.powerbi.com/view?r=eyJrIjoiNzM1ZjY2ZjMtNzM3ZS00N2Y1LTlkYWYtYjcyZTZhNTVlMjA3IiwidCI6ImYyYjc1NDM3LTJkMmMtNDVmOC04NDBkLTk5MmZlZWYxM2Y1YSJ9"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="link__text"
+                >
+                  Abrir em tela cheia <span>&rarr;</span>
+                </a>
+              </div>
+            </div>
+            <div class="work__image-box">
+              <div class="work__embed">
+                <iframe
+                  title="Relatório Power BI — Dashboard de RH"
+                  src="https://app.powerbi.com/view?r=eyJrIjoiNzM1ZjY2ZjMtNzM3ZS00N2Y1LTlkYWYtYjcyZTZhNTVlMjA3IiwidCI6ImYyYjc1NDM3LTJkMmMtNDVmOC04NDBkLTk5MmZlZWYxM2Y1YSJ9"
+                  loading="lazy"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+          </div>
+
+          <!-- Report 4: Análise de Clientes -->
+          <div class="work__box">
+            <div class="work__text">
+              <span class="work__tag">Setor Bancário · Crédito</span>
+              <h3>Análise de Clientes</h3>
+              <p>
+                Dashboard fictício focado em apresentar a distribuição de clientes de um banco por estado civil e categoria de fidelidade, acompanhando também a evolução do limite de crédito médio por idade.
+              </p>
+              <ul class="work__list">
+                <li>Power BI</li>
+                <li>DAX</li>
+                <li>Segmentação</li>
+                <li>Análise de Crédito</li>
+              </ul>
+              <div class="work__links">
+                <a
+                  href="https://app.powerbi.com/view?r=eyJrIjoiNTJjNGZjN2QtMTIzZS00MjdiLWJmZWYtOThlMzcxYzZiNzhhIiwidCI6ImYyYjc1NDM3LTJkMmMtNDVmOC04NDBkLTk5MmZlZWYxM2Y1YSJ9"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="link__text"
+                >
+                  Abrir em tela cheia <span>&rarr;</span>
+                </a>
+              </div>
+            </div>
+            <div class="work__image-box">
+              <div class="work__embed">
+                <iframe
+                  title="Relatório Power BI — Análise de Clientes Bancários"
+                  src="https://app.powerbi.com/view?r=eyJrIjoiNTJjNGZjN2QtMTIzZS00MjdiLWJmZWYtOThlMzcxYzZiNzhhIiwidCI6ImYyYjc1NDM3LTJkMmMtNDVmOC04NDBkLTk5MmZlZWYxM2Y1YSJ9"
+                  loading="lazy"
+                  allowfullscreen
+                ></iframe>
+              </div>
             </div>
           </div>
         </div>
@@ -162,25 +234,32 @@
         <h2>Sobre</h2>
         <div class="about__content">
           <div class="about__text">
-            <!-- Replace the below paragraph with info about yourself -->
             <p>
-              Tenho uma natureza reservada porém bastante cooperativa e curiosa. Possuo grande interesse por resolução 
-              de problemas e soluções criativas. A área de tecnologia me atraiu justamente por demandar e exercitar 
-              constantemente essas características. 
+              Sou bacharel em Sistemas de Informação pela Faculdade de Tecnologia da Unicamp e atualmente atuo como <strong>Analista de TI Júnior</strong> na Santa Ângela Construtora, com forte foco em <strong>Análise de Dados e Business Intelligence</strong>. No dia a dia, transformo dados operacionais, comerciais e financeiros em dashboards estratégicos no Power BI e Excel alimentados por consultas SQL, além de criar fluxos automatizados para agilizar processos internos.
             </p>
             <p>
-              Procuro sempre me aprimorar tanto de forma tanto acadêmica e profissional quanto pessoal, acredito que a 
-              busca por conhecimento e aprimoramento não possui um fim e torna o indivíduo ávido pelos estudos cada vez 
-              mais valoroso. Tendo isso em mente, procuro sempre encaixar momentos de estudo em minha rotina, seja para 
-              exercitar conhecimentos que já possuo ou adquirir novos.
+              Tenho perfil colaborativo, curioso e orientado à resolução criativa de problemas. Acredito que a busca por conhecimento e aprimoramento técnico não tem fim — por isso dedico tempo contínuo da minha rotina para aprofundar minhas bases em dados, modelagem, automação em Python e novas ferramentas que gerem impacto real nos negócios.
             </p>
-            <!-- Provide a link to your resume -->
-            <a href="./Curriculo Joao Pedro Coelho de Sousa.pdf" target="_blank" class="btn">Meu currículo</a>
+            <div class="about__actions">
+              <a
+                href="./Curriculo Joao Pedro Coelho de Sousa.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn"
+              >
+                Meu Currículo (PDF)
+              </a>
+              <a href="./index.html" class="btn">Voltar ao Portfólio</a>
+            </div>
           </div>
 
           <div class="about__photo-container">
-            <!-- Add a nice photo of yourself -->
-            <img class="about__photo" src="./images/Joao.jpeg" alt="" />
+            <img
+              class="about__photo"
+              src="./images/Joao.jpeg"
+              alt="Foto profissional de João Pedro Coelho de Sousa"
+              loading="lazy"
+            />
           </div>
         </div>
       </div>
@@ -194,17 +273,27 @@
       <h2>Entre em Contato!</h2>
       <div class="contact__info">
         <p>
-          Está procurando por insights e análises para impulsionar a estratégia 
-          da sua empresa? Ou talvez esteja buscando um especialista em Power BI 
-          para transformar todos aqueles dados brutos e planilhas desorganizadas 
-          em painéis interativos e fáceis de ler? Se quiser discutir uma solução 
-          criativa para um problema específico, ou apenas desejar dar um oi, 
-          sinta-se à vontade para entrar em contato. Farei o meu melhor para responder 
-          prontamente. A forma mais rápida de me contatar é pelo número ou e-mail:
+          Estou disponível para oportunidades como <strong>Analista de Dados Júnior / Analista de BI</strong> e também para conversar sobre projetos de Business Intelligence, painéis interativos em Power BI ou automação de planilhas e relatórios. Entre em contato pelo canal que preferir:
         </p>
-        <!-- Replace the email with yours -->
-        <a href="mailto:joaopedro.coelhosousa1@gmail.com" class="btn">joaopedro.coelhosousa1@gmail.com</a>
-        <a href="https://wa.me/5511982283044" class="btn">+55 (11) 98228-3044</a>
+        <div class="contact__actions">
+          <a href="mailto:joaopedro.coelhosousa1@gmail.com" class="btn">joaopedro.coelhosousa1@gmail.com</a>
+          <a
+            href="https://wa.me/5511982283044"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn"
+          >
+            +55 (11) 98228-3044
+          </a>
+          <a
+            href="https://www.linkedin.com/in/jo%C3%A3o-pedro-coelho-de-sousa"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn"
+          >
+            LinkedIn
+          </a>
+        </div>
       </div>
     </div>
   </section>
@@ -213,29 +302,40 @@
 
   <footer role="contentinfo" class="footer">
     <div class="row">
-      <!-- Update the links to point to your accounts -->
       <ul class="footer__social-links">
         <li class="footer__social-link-item">
-          <a href="https://github.com/ZakisKuniklo" title="Link to Github Profile">
-            <img src="./images/github.svg" class="footer__social-image" alt="Github">
+          <a
+            href="https://github.com/ZakisKuniklo"
+            title="Perfil no GitHub"
+            aria-label="Perfil de João Pedro no GitHub"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img src="./images/github.svg" class="footer__social-image" alt="" />
           </a>
         </li>
         <li class="footer__social-link-item">
-          <a href="https://www.linkedin.com/in/joão-pedro-coelho-de-sousa?utm_source=share_via&utm_content=profile&utm_medium=member_android">
-            <img src="./images/linkedin.svg" title="Link to Linkedin Profile" class="footer__social-image" alt="Linkedin">
+          <a
+            href="https://www.linkedin.com/in/jo%C3%A3o-pedro-coelho-de-sousa"
+            title="Perfil no LinkedIn"
+            aria-label="Perfil de João Pedro no LinkedIn"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img src="./images/linkedin.svg" class="footer__social-image" alt="" />
           </a>
         </li>
       </ul>
 
-      <!-- If you give me some credit by keeping the below paragraph, will be huge for me 😊 Thanks. -->
       <p>
-        &copy; 2020 - Template designed & developed by <a href="https://nisar.dev" class="link">Nisar</a>.
+        &copy; 2026 João Pedro Coelho de Sousa &middot; Template base por
+        <a href="https://nisar.dev" target="_blank" rel="noopener noreferrer" class="link">Nisar</a>.
       </p>
     </div>
   </footer>
 
-  <a href="#top" class="back-to-top" title="Back to Top">
-    <img src="./images/arrow-up.svg" alt="Back to Top" class="back-to-top__image"/>
+  <a href="#top" class="back-to-top" title="Voltar ao topo" aria-label="Voltar ao topo">
+    <img src="./images/arrow-up.svg" alt="" class="back-to-top__image" />
   </a>
   <script src="./index.js"></script>
 </body>

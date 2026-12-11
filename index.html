@@ -1,134 +1,315 @@
-<!-- 
-  Hello 😊.
-
-  This template is designed and developed by Nisar Hassan Naqvi
-  for anyone to use for free or customize the way they like.
-
-  Github Repo: https://github.com/nisarhassan12/portfolio-template/
-  My Website: https://nisar.dev
-
-  For business & inquires, contact me => syednisarhassan12@gmail.com
--->
-
-<!--
-  Follow the instructions written in comments to create your stunning portfolio
--->
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="shortcut icon" type="image/png" href="./images/favicon.png" />
 
-  <!-- Put your site title here -->
-  <title>
-    João Pedro Coelho de Sousa | Analista de Dados, bacharel em sistemas de informação, entusisasta de tecnologia
-  </title>
+  <title>João Pedro Coelho de Sousa | Analista de Dados &amp; Power BI</title>
+  <meta
+    name="description"
+    content="Portfólio profissional de João Pedro Coelho de Sousa — Analista de Dados e BI formado em Sistemas de Informação pela Unicamp, especialista em Power BI (DAX, Power Query), SQL Server, Excel e automação em Python."
+  />
+  <meta
+    name="keywords"
+    content="João Pedro Coelho de Sousa, Analista de Dados, Business Intelligence, Power BI, DAX, Power Query, Linguagem M, SQL Server, Excel, Python, Portfólio, Unicamp"
+  />
+  <link rel="canonical" href="https://joaopedrocoelhosousa.com.br/" />
+  <link rel="alternate" hreflang="pt-BR" href="https://joaopedrocoelhosousa.com.br/index.html" />
+  <link rel="alternate" hreflang="en" href="https://joaopedrocoelhosousa.com.br/index(EN).html" />
 
-  <meta name="description" content=" João Pedro Coelho de Sousa, Analista de Dados, bacharel em sistemas de informação, entusisasta de tecnologia">
-  <!-- Add some coding keywords below, Ex: (React, CSS etc) -->
-  <meta name="keywords" content="joão Pedro, (SQL,DAX,M)" />
-  <link rel="stylesheet" type="text/css"  href="index.css" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="João Pedro Coelho de Sousa | Analista de Dados &amp; Power BI" />
+  <meta
+    property="og:description"
+    content="Dashboards interativos em Power BI, modelagem SQL, automação em Python e projetos acadêmicos."
+  />
+  <meta property="og:url" content="https://joaopedrocoelhosousa.com.br/" />
+  <meta property="og:image" content="https://joaopedrocoelhosousa.com.br/images/Dashboard4.png" />
+
+  <link rel="stylesheet" type="text/css" href="./index.css" />
 </head>
 
 <body>
-
   <!-- ***** Header ***** -->
 
   <header class="header" role="banner" id="top">
     <div class="row">
-      <nav class="nav" role="navigation">
+      <nav class="nav" role="navigation" aria-label="Navegação principal">
         <ul class="nav__items">
           <li class="nav__item"><a href="#work" class="nav__link">Projetos</a></li>
-          <li class="nav__item">
-            <a href="#about" class="nav__link">Sobre</a>
-          </li>
-          <li class="nav__item">
-            <a href="#contact" class="nav__link">Contato</a>
-          </li>
-          <li class="nav__item">
-            <a href="./index(EN).html" class="nav__link">PT-BR</a>
+          <li class="nav__item"><a href="#about" class="nav__link">Sobre</a></li>
+          <li class="nav__item"><a href="#contact" class="nav__link">Contato</a></li>
+          <li class="nav__item nav__lang" aria-label="Seletor de idioma">
+            <a href="./index.html" class="nav__link nav__link--active" aria-current="page">PT</a>
+            <span class="nav__lang-sep" aria-hidden="true">|</span>
+            <a href="./index(EN).html" class="nav__link" hreflang="en" lang="en">EN</a>
           </li>
         </ul>
       </nav>
     </div>
+
     <div class="header__text-box row">
       <div class="header__text">
         <h1 class="heading-primary">
-          <!-- Replace the following name with your name -->
           <span>João Pedro Coelho de Sousa</span>
         </h1>
-        <!-- Put a small paragraph about yourself -->
-        <p>Analista de Dados, bacharel em sistemas de informação, entusisasta de tecnologia</p>
-        <a href="#contact" class="btn btn--pink">Entre em Contato!</a>
+        <p>Analista de Dados | Bacharel em Sistemas de Informação | Entusiasta de Tecnologia</p>
+        <div class="header__actions">
+          <a href="#contact" class="btn btn--pink">Entre em Contato!</a>
+          <a href="#work" class="btn">Ver Projetos</a>
+        </div>
       </div>
     </div>
   </header>
 
-
-;  <main role="main">
-
-    <!-- ***** Work ***** -->
+  <main role="main">
+    <!-- ***** Work / Projects ***** -->
 
     <section class="work" id="work">
       <div class="row">
         <h2>Projetos</h2>
+        <p class="work__intro">
+          Seleção dos meus principais dashboards em Power BI, soluções de automação em Python e pesquisa acadêmica.
+        </p>
+
         <div class="work__boxes">
-
-          <!-- Each div with the work__box class is a project. -->
-
+          <!-- Power BI #1: Faturas e Inadimplência -->
           <div class="work__box">
             <div class="work__text">
-              <h3>Dashboards em Power BI</h3>
+              <span class="work__tag">Power BI · Destaque · Setor Imobiliário</span>
+              <h3>Faturas e Inadimplência — Gestão de Cobrança</h3>
               <p>
-                Dashboards interativos completos em power BI.  
+                <strong>Problema:</strong> Falta de visibilidade consolidada sobre clientes inadimplentes, tipos de parcela em atraso e priorização da régua de cobrança em uma construtora.
+                <br />
+                <strong>Solução &amp; Insight:</strong> Painel interativo com filtros dinâmicos por data de vencimento, empreendimento e torre, monitorando 199 unidades inadimplentes e R$ 778,9 mil vencidos por empreendimento, tipo de parcela (entrada, anual, financiamento, mensal e juros de obra) e estágio de cobrança (jurídica, parceiro e faixas de atraso).
               </p>
               <ul class="work__list">
-                <li>Clique em veja mais para ver outros relatórios</li>
+                <li>Power BI</li>
+                <li>DAX</li>
+                <li>Contas a Receber</li>
+                <li>Setor Imobiliário</li>
               </ul>
               <div class="work__links">
-                <a href="./PowerBI.html"_blank" class="link__text">
-                  Ver mais <span>&rarr;</span>
-                </a>
-                <a href="https://github.com/nisarhassan12/portfolio" title="View Source Code" target="_blank">
-                  <img src="./images/github.svg" class="work__code" alt="GitHub">
+                <a
+                  href="https://app.powerbi.com/view?r=eyJrIjoiMjVmODVlMzEtYjJmZS00OGRkLWE4M2MtMTBlNGU2NTk2YzVmIiwidCI6ImYyYjc1NDM3LTJkMmMtNDVmOC04NDBkLTk5MmZlZWYxM2Y1YSJ9"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="link__text"
+                >
+                  Interagir com Dashboard <span>&rarr;</span>
                 </a>
               </div>
             </div>
             <div class="work__image-box">
-               <img src="./images/Dashboard3.png" class="work__image" alt="project 1">
+              <a
+                href="https://app.powerbi.com/view?r=eyJrIjoiMjVmODVlMzEtYjJmZS00OGRkLWE4M2MtMTBlNGU2NTk2YzVmIiwidCI6ImYyYjc1NDM3LTJkMmMtNDVmOC04NDBkLTk5MmZlZWYxM2Y1YSJ9"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Abrir Dashboard Faturas e Inadimplência no Power BI"
+              >
+                <img
+                  src="./images/Dashboard4.png"
+                  class="work__image"
+                  alt="Dashboard de Faturas e Inadimplência em Power BI para construtora mostrando unidades inadimplentes, total vencido por empreendimento, tipo de parcela e tipo de cobrança"
+                  loading="lazy"
+                />
+              </a>
             </div>
           </div>
-      
+
+          <!-- Power BI #2: Dashboard RH -->
           <div class="work__box">
             <div class="work__text">
-              <h3>Desenvolvimento de um Protótipo de Jogo Sério para Crianças com TDAH </h3>
+              <span class="work__tag">Power BI · People Analytics</span>
+              <h3>Dashboard de RH — Headcount e Engajamento</h3>
               <p>
-                O presente trabalho propõe o desenvolvimento de um protótipo 
-                de jogo sério com temática de fazenda direcionado a crianças 
-                com Transtorno de Déficit de Atenção e Hiperatividade. O 
-                desenvolvimento foi fundamentado nos princípios da User 
-                centered Design Sprint, do modelo Experience, Dynamics and 
-                Artifacts Framework e no Design Thinking. O objetivo é entregar 
-                um protótipo que possa oferecer mecanismos lúdicos no apoio a 
-                indivíduos com desafios específicos de aprendizado e organização. 
+                <strong>Problema:</strong> Necessidade de visibilidade rápida sobre distribuição de cargos, perfil demográfico e engajamento da equipe.
+                <br />
+                <strong>Solução &amp; Insight:</strong> Relatório com filtro dinâmico de faixa etária acompanhando 1.400 colaboradores por função, gênero, média salarial, experiência, nível de envolvimento e disponibilidade para horas extras.
               </p>
               <ul class="work__list">
-                <li>Feito no RPG Maker VX Ace</li>
+                <li>Power BI</li>
+                <li>DAX</li>
+                <li>KPIs de RH</li>
+                <li>Modelagem de Dados</li>
               </ul>
               <div class="work__links">
-                <a href="https://sol.sbc.org.br/index.php/wetie/article/view/26437" class="link__text">
-                   Acessar trabalho<span>&rarr;</span>
-                </a>
-                <a href="#">
-                  <img src="./images/github.svg" class="work__code" title="View Source Code" alt="GitHub">
+                <a
+                  href="https://app.powerbi.com/view?r=eyJrIjoiNzM1ZjY2ZjMtNzM3ZS00N2Y1LTlkYWYtYjcyZTZhNTVlMjA3IiwidCI6ImYyYjc1NDM3LTJkMmMtNDVmOC04NDBkLTk5MmZlZWYxM2Y1YSJ9"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="link__text"
+                >
+                  Interagir com Dashboard <span>&rarr;</span>
                 </a>
               </div>
             </div>
             <div class="work__image-box">
-              <img src="./images/fazenda.png" class="work__image" alt="Project 3" />
+              <a
+                href="https://app.powerbi.com/view?r=eyJrIjoiNzM1ZjY2ZjMtNzM3ZS00N2Y1LTlkYWYtYjcyZTZhNTVlMjA3IiwidCI6ImYyYjc1NDM3LTJkMmMtNDVmOC04NDBkLTk5MmZlZWYxM2Y1YSJ9"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Abrir Dashboard de RH no Power BI"
+              >
+                <img
+                  src="./images/Dashboard2.png"
+                  class="work__image"
+                  alt="Dashboard de RH em Power BI apresentando headcount, gênero, salário médio, cargos, engajamento e horas extras"
+                  loading="lazy"
+                />
+              </a>
+            </div>
+          </div>
+
+          <!-- Power BI #3: Análise de Clientes -->
+          <div class="work__box">
+            <div class="work__text">
+              <span class="work__tag">Power BI · Análise Bancária</span>
+              <h3>Análise de Clientes — Crédito e Fidelidade</h3>
+              <p>
+                <strong>Problema:</strong> Compreender o perfil demográfico e o comportamento de concessão de crédito de uma carteira bancária.
+                <br />
+                <strong>Solução &amp; Insight:</strong> Painel analítico segmentando a base por estado civil e categoria de fidelidade (Bronze, Prata, Ouro e Diamante), cruzado com a curva de limite médio de crédito por idade.
+              </p>
+              <ul class="work__list">
+                <li>Power BI</li>
+                <li>DAX</li>
+                <li>Segmentação</li>
+                <li>Análise de Crédito</li>
+              </ul>
+              <div class="work__links">
+                <a
+                  href="https://app.powerbi.com/view?r=eyJrIjoiNTJjNGZjN2QtMTIzZS00MjdiLWJmZWYtOThlMzcxYzZiNzhhIiwidCI6ImYyYjc1NDM3LTJkMmMtNDVmOC04NDBkLTk5MmZlZWYxM2Y1YSJ9"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="link__text"
+                >
+                  Interagir com Dashboard <span>&rarr;</span>
+                </a>
+              </div>
+            </div>
+            <div class="work__image-box">
+              <a
+                href="https://app.powerbi.com/view?r=eyJrIjoiNTJjNGZjN2QtMTIzZS00MjdiLWJmZWYtOThlMzcxYzZiNzhhIiwidCI6ImYyYjc1NDM3LTJkMmMtNDVmOC04NDBkLTk5MmZlZWYxM2Y1YSJ9"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Abrir Dashboard Análise de Clientes no Power BI"
+              >
+                <img
+                  src="./images/Dashboard1.png"
+                  class="work__image"
+                  alt="Dashboard de Análise de Clientes Bancários em Power BI com estado civil, tipos de fidelidade e limite de crédito por idade"
+                  loading="lazy"
+                />
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA Galeria Completa de Power BI -->
+        <div class="work__more">
+          <p class="work__more-text">
+            Quer explorar os relatórios interativos diretamente na página (incluindo o painel de Balanço Geral e Margem de Lucro)?
+          </p>
+          <a href="./PowerBI.html" class="btn">Ver todos os relatórios em Power BI &rarr;</a>
+        </div>
+
+        <div class="work__boxes">
+          <!-- Novo Projeto: PyAutoGUI-UI -->
+          <div class="work__box">
+            <div class="work__text">
+              <span class="work__tag">Python · Automação RPA</span>
+              <h3>PyAutoGUI-UI — Automação Visual com Excel e CSV</h3>
+              <p>
+                <strong>Problema:</strong> Rotinas repetitivas em sistemas desktop e preenchimento manual de dados consomem tempo operacional e aumentam o risco de erro humano.
+                <br />
+                <strong>Solução &amp; Insight:</strong> Aplicação desktop multiplataforma em Python e Tkinter (tema escuro) para montar, executar e exportar fluxos visuais do PyAutoGUI integrados diretamente a planilhas Excel e arquivos CSV.
+              </p>
+              <ul class="work__list">
+                <li>Python</li>
+                <li>Tkinter</li>
+                <li>PyAutoGUI</li>
+                <li>Excel &amp; CSV</li>
+              </ul>
+              <div class="work__links">
+                <a
+                  href="https://github.com/ZakisKuniklo/PyAutoGUI-UI"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="link__text"
+                >
+                  Ver Repositório <span>&rarr;</span>
+                </a>
+                <a
+                  href="https://github.com/ZakisKuniklo/PyAutoGUI-UI"
+                  title="Ver código-fonte no GitHub"
+                  aria-label="Código-fonte do PyAutoGUI-UI no GitHub"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img src="./images/github.svg" class="work__code" alt="" />
+                </a>
+              </div>
+            </div>
+            <div class="work__image-box">
+              <a
+                href="https://github.com/ZakisKuniklo/PyAutoGUI-UI"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Abrir repositório PyAutoGUI-UI no GitHub"
+              >
+                <img
+                  src="./images/pyautogui-ui.svg"
+                  class="work__image"
+                  alt="Interface visual do projeto PyAutoGUI-UI em Python e Tkinter para automação integrada a planilhas Excel e CSV"
+                  loading="lazy"
+                />
+              </a>
+            </div>
+          </div>
+
+          <!-- Projeto Acadêmico: TCC Unicamp -->
+          <div class="work__box">
+            <div class="work__text">
+              <span class="work__tag">Projeto Acadêmico · TCC Unicamp</span>
+              <h3>Protótipo de Jogo Sério para Crianças com TDAH</h3>
+              <p>
+                Artigo publicado na SBC (WETIE) propondo um protótipo de jogo sério com temática de fazenda direcionado a crianças com Transtorno de Déficit de Atenção e Hiperatividade. Fundamentado em <em>User-Centered Design Sprint</em>, modelo <em>Experience, Dynamics and Artifacts (EDA)</em> e <em>Design Thinking</em>, oferecendo mecanismos lúdicos de apoio à organização e ao aprendizado.
+              </p>
+              <ul class="work__list">
+                <li>RPG Maker VX Ace</li>
+                <li>Design Thinking</li>
+                <li>Design Sprint</li>
+                <li>Publicação SBC</li>
+              </ul>
+              <div class="work__links">
+                <a
+                  href="https://sol.sbc.org.br/index.php/wetie/article/view/26437"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="link__text"
+                >
+                  Acessar Trabalho <span>&rarr;</span>
+                </a>
+              </div>
+            </div>
+            <div class="work__image-box">
+              <a
+                href="https://sol.sbc.org.br/index.php/wetie/article/view/26437"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Acessar artigo publicado na SBC sobre o Jogo Sério para crianças com TDAH"
+              >
+                <img
+                  src="./images/fazenda.png"
+                  class="work__image"
+                  alt="Mapa de fazenda do protótipo de jogo sério para crianças com TDAH desenvolvido no RPG Maker VX Ace"
+                  loading="lazy"
+                />
+              </a>
             </div>
           </div>
         </div>
@@ -142,25 +323,69 @@
         <h2>Sobre</h2>
         <div class="about__content">
           <div class="about__text">
-            <!-- Replace the below paragraph with info about yourself -->
             <p>
-              Tenho uma natureza reservada porém bastante cooperativa e curiosa. Possuo grande interesse por resolução 
-              de problemas e soluções criativas. A área de tecnologia me atraiu justamente por demandar e exercitar 
-              constantemente essas características. 
+              Sou bacharel em Sistemas de Informação pela Faculdade de Tecnologia da Unicamp e atualmente atuo como <strong>Analista de TI Júnior</strong> na Santa Ângela Construtora, com forte foco em <strong>Análise de Dados e Business Intelligence</strong>. No dia a dia, transformo dados operacionais, comerciais e financeiros em dashboards estratégicos no Power BI e Excel alimentados por consultas SQL, além de criar fluxos automatizados para agilizar processos internos.
             </p>
             <p>
-              Procuro sempre me aprimorar tanto de forma tanto acadêmica e profissional quanto pessoal, acredito que a 
-              busca por conhecimento e aprimoramento não possui um fim e torna o indivíduo ávido pelos estudos cada vez 
-              mais valoroso. Tendo isso em mente, procuro sempre encaixar momentos de estudo em minha rotina, seja para 
-              exercitar conhecimentos que já possuo ou adquirir novos.
+              Tenho perfil colaborativo, curioso e orientado à resolução criativa de problemas. Acredito que a busca por conhecimento e aprimoramento técnico não tem fim — por isso dedico tempo contínuo da minha rotina para aprofundar minhas bases em dados, modelagem, automação em Python e novas ferramentas que gerem impacto real nos negócios.
             </p>
-            <!-- Provide a link to your resume -->
-            <a href="./Curriculo Joao Pedro Coelho de Sousa.pdf" target="_blank" class="btn">Meu currículo</a>
+            <div class="about__actions">
+              <a
+                href="./Curriculo Joao Pedro Coelho de Sousa.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn"
+              >
+                Meu Currículo (PDF)
+              </a>
+            </div>
           </div>
 
           <div class="about__photo-container">
-            <!-- Add a nice photo of yourself -->
-            <img class="about__photo" src="./images/Joao.jpeg" alt="" />
+            <img
+              class="about__photo"
+              src="./images/Joao.jpeg"
+              alt="Foto profissional de João Pedro Coelho de Sousa"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <div class="skills" aria-labelledby="skills-heading">
+          <h3 id="skills-heading" class="skills__heading">Stack Técnica</h3>
+          <div class="skills__grid">
+            <div class="skills__group">
+              <h4 class="skills__title">Dados &amp; Business Intelligence</h4>
+              <ul class="skills__items">
+                <li>Power BI</li>
+                <li>DAX</li>
+                <li>Power Query (M)</li>
+                <li>Excel Avançado</li>
+                <li>Modelagem de Dados</li>
+                <li>Dashboards Interativos</li>
+              </ul>
+            </div>
+
+            <div class="skills__group">
+              <h4 class="skills__title">Linguagens &amp; Banco de Dados</h4>
+              <ul class="skills__items">
+                <li>SQL</li>
+                <li>Microsoft SQL Server</li>
+                <li>Python</li>
+                <li>HTML5 &amp; CSS3</li>
+                <li>JavaScript</li>
+              </ul>
+            </div>
+
+            <div class="skills__group">
+              <h4 class="skills__title">Automação &amp; Ferramentas</h4>
+              <ul class="skills__items">
+                <li>PyAutoGUI</li>
+                <li>Tkinter</li>
+                <li>Integração Excel/CSV</li>
+                <li>Git &amp; GitHub</li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>
@@ -174,17 +399,27 @@
       <h2>Entre em Contato!</h2>
       <div class="contact__info">
         <p>
-          Está procurando por insights e análises para impulsionar a estratégia 
-          da sua empresa? Ou talvez esteja buscando um especialista em Power BI 
-          para transformar todos aqueles dados brutos e planilhas desorganizadas 
-          em painéis interativos e fáceis de ler? Se quiser discutir uma solução 
-          criativa para um problema específico, ou apenas desejar dar um oi, 
-          sinta-se à vontade para entrar em contato. Farei o meu melhor para responder 
-          prontamente. A forma mais rápida de me contatar é pelo telefone ou e-mail:
+          Estou disponível para oportunidades como <strong>Analista de Dados Júnior / Analista de BI</strong> e também para conversar sobre projetos de Business Intelligence, painéis interativos em Power BI ou automação de planilhas e relatórios. Se quiser discutir uma vaga, um desafio de dados ou apenas dar um oi, entre em contato pelo canal que preferir:
         </p>
-        <!-- Replace the email with yours -->
-        <a href="mailto:joaopedro.coelhosousa1@gmail.com" class="btn">joaopedro.coelhosousa1@gmail.com</a>
-        <a href="https://wa.me/5511982283044" class="btn">+55 (11) 98228-3044</a>
+        <div class="contact__actions">
+          <a href="mailto:joaopedro.coelhosousa1@gmail.com" class="btn">joaopedro.coelhosousa1@gmail.com</a>
+          <a
+            href="https://wa.me/5511982283044"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn"
+          >
+            +55 (11) 98228-3044
+          </a>
+          <a
+            href="https://www.linkedin.com/in/jo%C3%A3o-pedro-coelho-de-sousa"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn"
+          >
+            LinkedIn
+          </a>
+        </div>
       </div>
     </div>
   </section>
@@ -193,29 +428,40 @@
 
   <footer role="contentinfo" class="footer">
     <div class="row">
-      <!-- Update the links to point to your accounts -->
       <ul class="footer__social-links">
         <li class="footer__social-link-item">
-          <a href="https://github.com/ZakisKuniklo" title="Link to Github Profile">
-            <img src="./images/github.svg" class="footer__social-image" alt="Github">
+          <a
+            href="https://github.com/ZakisKuniklo"
+            title="Perfil no GitHub"
+            aria-label="Perfil de João Pedro no GitHub"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img src="./images/github.svg" class="footer__social-image" alt="" />
           </a>
         </li>
         <li class="footer__social-link-item">
-          <a href="https://www.linkedin.com/in/joão-pedro-coelho-de-sousa?utm_source=share_via&utm_content=profile&utm_medium=member_android">
-            <img src="./images/linkedin.svg" title="Link to Linkedin Profile" class="footer__social-image" alt="Linkedin">
+          <a
+            href="https://www.linkedin.com/in/jo%C3%A3o-pedro-coelho-de-sousa"
+            title="Perfil no LinkedIn"
+            aria-label="Perfil de João Pedro no LinkedIn"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img src="./images/linkedin.svg" class="footer__social-image" alt="" />
           </a>
         </li>
       </ul>
 
-      <!-- If you give me some credit by keeping the below paragraph, will be huge for me 😊 Thanks. -->
       <p>
-        &copy; 2020 - Template designed & developed by <a href="https://nisar.dev" class="link">Nisar</a>.
+        &copy; 2026 João Pedro Coelho de Sousa &middot; Template base por
+        <a href="https://nisar.dev" target="_blank" rel="noopener noreferrer" class="link">Nisar</a>.
       </p>
     </div>
   </footer>
 
-  <a href="#top" class="back-to-top" title="Back to Top">
-    <img src="./images/arrow-up.svg" alt="Back to Top" class="back-to-top__image"/>
+  <a href="#top" class="back-to-top" title="Voltar ao topo" aria-label="Voltar ao topo">
+    <img src="./images/arrow-up.svg" alt="" class="back-to-top__image" />
   </a>
   <script src="./index.js"></script>
 </body>
