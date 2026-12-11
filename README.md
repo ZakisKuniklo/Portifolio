@@ -6,7 +6,7 @@ Portfólio bilíngue (PT-BR e EN) focado em **Análise de Dados, Business Intell
 💼 **LinkedIn:** [linkedin.com/in/joão-pedro-coelho-de-sousa](https://www.linkedin.com/in/jo%C3%A3o-pedro-coelho-de-sousa)  
 🐙 **GitHub:** [github.com/ZakisKuniklo](https://github.com/ZakisKuniklo)
 
-![Preview do Portfólio](./images/portfolio-preview.png)
+![Preview do Portfólio](./images/portfolio-preview.jpg)
 
 ---
 

@@ -440,7 +440,7 @@ body:not(.user-is-tabbing) a:focus {
     flex-direction: column;
     min-height: 100vh;
     background: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.72)),
-        url('./images/wallhaven2.png');
+        url('./images/wallhaven2.jpg');
     background-size: cover;
     background-position: center;
     background-attachment: fixed;

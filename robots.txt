@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://joaopedrocoelhosousa.com.br/sitemap.xml
