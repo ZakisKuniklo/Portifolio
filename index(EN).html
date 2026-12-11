@@ -1,131 +1,416 @@
-<!-- 
-  Hello 😊.
-
-  This template is designed and developed by Nisar Hassan Naqvi
-  for anyone to use for free or customize the way they like.
-
-  Github Repo: https://github.com/nisarhassan12/portfolio-template/
-  My Website: https://nisar.dev
-
-  For business & inquires, contact me => syednisarhassan12@gmail.com
--->
-
-<!--
-  Follow the instructions written in comments to create your stunning portfolio
--->
-
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="João Pedro Coelho de Sousa" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#000000" />
+  <link rel="icon" type="image/png" href="./images/favicon.png" />
   <link rel="shortcut icon" type="image/png" href="./images/favicon.png" />
 
-  <!-- Put your site title here -->
-  <title>
-    João Pedro Coelho de Sousa | Data Analyst, Bachelor of Information Systems, Tech Enthusiast
-  </title>
+  <title>João Pedro Coelho de Sousa | Data Analyst &amp; Power BI</title>
+  <meta
+    name="description"
+    content="Professional portfolio of João Pedro Coelho de Sousa — Data & BI Analyst with a B.S. in Information Systems from Unicamp, specialized in Power BI (DAX, Power Query), SQL Server, Excel, and Python automation."
+  />
+  <meta
+    name="keywords"
+    content="João Pedro Coelho de Sousa, Data Analyst, Business Intelligence, Power BI, DAX, Power Query, M Language, SQL Server, Excel, Python, Portfolio, Unicamp"
+  />
+  <link rel="canonical" href="https://joaopedrocoelhosousa.com.br/index(EN).html" />
+  <link rel="alternate" hreflang="pt-BR" href="https://joaopedrocoelhosousa.com.br/" />
+  <link rel="alternate" hreflang="en" href="https://joaopedrocoelhosousa.com.br/index(EN).html" />
+  <link rel="alternate" hreflang="x-default" href="https://joaopedrocoelhosousa.com.br/" />
 
-  <meta name="description" content="Add small description of yourslef.">
-  <!-- Add some coding keywords below, Ex: (React, CSS etc) -->
-  <meta name="keywords" content="Put your name, skills and some coding keywords" />
-  <link rel="stylesheet" href="index.css" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="João Pedro Coelho de Sousa" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="pt_BR" />
+  <meta property="og:title" content="João Pedro Coelho de Sousa | Data Analyst &amp; Power BI" />
+  <meta
+    property="og:description"
+    content="Interactive Power BI dashboards, SQL data modeling, Python visual automation, and academic research."
+  />
+  <meta property="og:url" content="https://joaopedrocoelhosousa.com.br/index(EN).html" />
+  <meta property="og:image" content="https://joaopedrocoelhosousa.com.br/images/Dashboard4.png" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="574" />
+  <meta
+    property="og:image:alt"
+    content="Power BI Overdue Invoices dashboard built by João Pedro Coelho de Sousa"
+  />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="João Pedro Coelho de Sousa | Data Analyst &amp; Power BI" />
+  <meta
+    name="twitter:description"
+    content="Interactive Power BI dashboards, SQL data modeling, Python visual automation, and academic research."
+  />
+  <meta name="twitter:image" content="https://joaopedrocoelhosousa.com.br/images/Dashboard4.png" />
+  <meta
+    name="twitter:image:alt"
+    content="Power BI Overdue Invoices dashboard built by João Pedro Coelho de Sousa"
+  />
+
+  <link rel="preload" href="./fonts/Jost-Regular.ttf" as="font" type="font/ttf" crossorigin />
+  <link rel="preload" href="./fonts/HKGrotesk-Regular.woff" as="font" type="font/woff" crossorigin />
+  <link rel="preload" href="./images/wallhaven2.jpg" as="image" />
+  <link rel="stylesheet" type="text/css" href="./index.css" />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://joaopedrocoelhosousa.com.br/#website",
+          "url": "https://joaopedrocoelhosousa.com.br/",
+          "name": "Portfolio — João Pedro Coelho de Sousa",
+          "inLanguage": "en"
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://joaopedrocoelhosousa.com.br/index(EN).html#profilepage",
+          "url": "https://joaopedrocoelhosousa.com.br/index(EN).html",
+          "name": "João Pedro Coelho de Sousa | Data Analyst & Power BI",
+          "inLanguage": "en",
+          "isPartOf": { "@id": "https://joaopedrocoelhosousa.com.br/#website" },
+          "mainEntity": { "@id": "https://joaopedrocoelhosousa.com.br/#person" }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://joaopedrocoelhosousa.com.br/#person",
+          "name": "João Pedro Coelho de Sousa",
+          "url": "https://joaopedrocoelhosousa.com.br/index(EN).html",
+          "image": "https://joaopedrocoelhosousa.com.br/images/Joao.jpeg",
+          "jobTitle": "Junior IT Analyst / Data & BI Analyst",
+          "email": "mailto:joaopedro.coelhosousa1@gmail.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Jundiaí",
+            "addressRegion": "SP",
+            "addressCountry": "BR"
+          },
+          "worksFor": {
+            "@type": "Organization",
+            "name": "Santa Ângela Construtora LTDA"
+          },
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "University of Campinas (Unicamp)"
+          },
+          "knowsAbout": [
+            "Data Analysis",
+            "Business Intelligence",
+            "Power BI",
+            "DAX",
+            "Power Query",
+            "SQL",
+            "Microsoft SQL Server",
+            "Excel",
+            "Python",
+            "Process Automation"
+          ],
+          "sameAs": [
+            "https://www.linkedin.com/in/jo%C3%A3o-pedro-coelho-de-sousa",
+            "https://github.com/ZakisKuniklo"
+          ]
+        }
+      ]
+    }
+  </script>
 </head>
 
 <body>
-
   <!-- ***** Header ***** -->
 
   <header class="header" role="banner" id="top">
     <div class="row">
-      <nav class="nav" role="navigation">
+      <nav class="nav" role="navigation" aria-label="Main navigation">
         <ul class="nav__items">
           <li class="nav__item"><a href="#work" class="nav__link">Projects</a></li>
-          <li class="nav__item">
-            <a href="#about" class="nav__link">About</a>
-          </li>
-          <li class="nav__item">
-            <a href="#contact" class="nav__link">Contact</a>
-          </li>
-          <li class="nav__item">
-            <a href="./index.html" class="nav__link">EN(US)</a>
+          <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+          <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+          <li class="nav__item nav__lang" aria-label="Language switcher">
+            <a href="./index.html" class="nav__link" hreflang="pt-BR" lang="pt-BR">PT</a>
+            <span class="nav__lang-sep" aria-hidden="true">|</span>
+            <a href="./index(EN).html" class="nav__link nav__link--active" aria-current="page">EN</a>
           </li>
         </ul>
       </nav>
     </div>
+
     <div class="header__text-box row">
       <div class="header__text">
         <h1 class="heading-primary">
-          <!-- Replace the following name with your name -->
           <span>João Pedro Coelho de Sousa</span>
         </h1>
-        <!-- Put a small paragraph about yourself -->
-        <p>Data Analyst, Bachelor of Information Systems, Tech Enthusiast</p>
-        <a href="#contact" class="btn btn--pink">Get in touch!</a>
+        <p>Data Analyst | Bachelor of Information Systems | Tech Enthusiast</p>
+        <div class="header__actions">
+          <a href="#contact" class="btn btn--pink">Get in touch!</a>
+          <a href="#work" class="btn">View Projects</a>
+        </div>
       </div>
     </div>
   </header>
 
   <main role="main">
-
-    <!-- ***** Work ***** -->
+    <!-- ***** Work / Projects ***** -->
 
     <section class="work" id="work">
       <div class="row">
         <h2>Projects</h2>
-        <div class="work__boxes">
+        <p class="work__intro">
+          A curated selection of my key Power BI dashboards, Python automation tools, and academic work.
+        </p>
 
-          <!-- Each div with the work__box class is a project. -->
+        <div class="work__boxes">
+          <!-- Power BI #1: Overdue Invoices -->
           <div class="work__box">
             <div class="work__text">
-              <h3>Power BI Dashboards</h3>
+              <span class="work__tag">Power BI · Featured · Real Estate</span>
+              <h3>Overdue Invoices — Collections &amp; Aging</h3>
               <p>
-                interactive Dashboards with power BI.  
+                <strong>Problem:</strong> Lack of consolidated visibility into past-due units, installment types in arrears, and collection prioritization for a construction company.
+                <br />
+                <strong>Solution &amp; Insight:</strong> Interactive dashboard with dynamic due-date, development, and tower filters tracking 199 overdue units and R$ 778.9K in past-due invoices across developments, installment types (down payment, annual, financing, monthly, construction interest), and collection stages (legal, partner, and aging brackets).
               </p>
               <ul class="work__list">
-                <li>Click to se other dashboards</li>
+                <li>Power BI</li>
+                <li>DAX</li>
+                <li>Accounts Receivable</li>
+                <li>Real Estate</li>
               </ul>
               <div class="work__links">
-                <a href="./PowerBI(EN).html"_blank" class="link__text">
-                  See more <span>&rarr;</span>
-                </a>
-                <a href="https://github.com/nisarhassan12/portfolio" title="View Source Code" target="_blank">
-                  <img src="./images/github.svg" class="work__code" alt="GitHub">
+                <a
+                  href="https://app.powerbi.com/view?r=eyJrIjoiMjVmODVlMzEtYjJmZS00OGRkLWE4M2MtMTBlNGU2NTk2YzVmIiwidCI6ImYyYjc1NDM3LTJkMmMtNDVmOC04NDBkLTk5MmZlZWYxM2Y1YSJ9"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="link__text"
+                >
+                  Interact with Dashboard <span>&rarr;</span>
                 </a>
               </div>
             </div>
             <div class="work__image-box">
-               <img src="./images/Dashboard3.png" class="work__image" alt="project 1">
+              <a
+                href="https://app.powerbi.com/view?r=eyJrIjoiMjVmODVlMzEtYjJmZS00OGRkLWE4M2MtMTBlNGU2NTk2YzVmIiwidCI6ImYyYjc1NDM3LTJkMmMtNDVmOC04NDBkLTk5MmZlZWYxM2Y1YSJ9"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open Overdue Invoices Dashboard in Power BI"
+              >
+                <img
+                  src="./images/Dashboard4.png"
+                  width="1024"
+                  height="574"
+                  class="work__image"
+                  alt="Power BI Overdue Invoices dashboard for a construction company displaying overdue units, total overdue by development, installment type, and collection stage"
+                  loading="lazy"
+                />
+              </a>
             </div>
           </div>
-      
+
+          <!-- Power BI #2: HR Dashboard -->
           <div class="work__box">
             <div class="work__text">
-              <h3>Developing a Serious Game Prototype for Children with ADHD </h3>
+              <span class="work__tag">Power BI · People Analytics</span>
+              <h3>HR Dashboard — Headcount &amp; Engagement</h3>
               <p>
-                This study proposes the development of a serious game prototype 
-                with a farm theme aimed at children with Attention Deficit 
-                Hyperactivity Disorder. The development was based on the principles 
-                of the User Centered Design Sprint, the Experience, Dynamics, 
-                and Artifacts Framework model, and Design Thinking. The goal is 
-                to deliver a prototype that can provide playful mechanisms to 
-                support individuals with specific learning and organizational challenges.  
+                <strong>Problem:</strong> Lack of quick visibility into workforce composition, role distribution, and employee engagement metrics.
+                <br />
+                <strong>Solution &amp; Insight:</strong> Interactive dashboard with dynamic age filtering across 1,400 employees, breaking down headcount by role, gender, average salary, tenure, engagement level, and overtime availability.
               </p>
               <ul class="work__list">
-                <li>Made on RPG Maker VX Ace</li>
+                <li>Power BI</li>
+                <li>DAX</li>
+                <li>HR KPIs</li>
+                <li>Data Modeling</li>
               </ul>
               <div class="work__links">
-                <a href="https://sol.sbc.org.br/index.php/wetie/article/view/26437" class="link__text">
-                   See full work<span>&rarr;</span>
-                </a>
-                <a href="#">
-                  <img src="./images/github.svg" class="work__code" title="View Source Code" alt="GitHub">
+                <a
+                  href="https://app.powerbi.com/view?r=eyJrIjoiNzM1ZjY2ZjMtNzM3ZS00N2Y1LTlkYWYtYjcyZTZhNTVlMjA3IiwidCI6ImYyYjc1NDM3LTJkMmMtNDVmOC04NDBkLTk5MmZlZWYxM2Y1YSJ9"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="link__text"
+                >
+                  Interact with Dashboard <span>&rarr;</span>
                 </a>
               </div>
             </div>
             <div class="work__image-box">
-              <img src="./images/fazenda.png" class="work__image" alt="Project 3" />
+              <a
+                href="https://app.powerbi.com/view?r=eyJrIjoiNzM1ZjY2ZjMtNzM3ZS00N2Y1LTlkYWYtYjcyZTZhNTVlMjA3IiwidCI6ImYyYjc1NDM3LTJkMmMtNDVmOC04NDBkLTk5MmZlZWYxM2Y1YSJ9"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open HR Dashboard in Power BI"
+              >
+                <img
+                  src="./images/Dashboard2.png"
+                  width="1124"
+                  height="635"
+                  class="work__image"
+                  alt="Power BI HR Dashboard showing employee headcount, gender split, average salary, roles, engagement, and overtime"
+                  loading="lazy"
+                />
+              </a>
+            </div>
+          </div>
+
+          <!-- Power BI #3: Customer Analysis -->
+          <div class="work__box">
+            <div class="work__text">
+              <span class="work__tag">Power BI · Banking Analytics</span>
+              <h3>Customer Analysis — Credit &amp; Loyalty</h3>
+              <p>
+                <strong>Problem:</strong> Understanding customer demographics and credit limit patterns across a retail banking portfolio.
+                <br />
+                <strong>Solution &amp; Insight:</strong> Analytical report segmenting customers by marital status and loyalty tier (Bronze, Silver, Gold, Diamond), combined with an age-based average credit limit distribution curve.
+              </p>
+              <ul class="work__list">
+                <li>Power BI</li>
+                <li>DAX</li>
+                <li>Segmentation</li>
+                <li>Credit Analytics</li>
+              </ul>
+              <div class="work__links">
+                <a
+                  href="https://app.powerbi.com/view?r=eyJrIjoiNTJjNGZjN2QtMTIzZS00MjdiLWJmZWYtOThlMzcxYzZiNzhhIiwidCI6ImYyYjc1NDM3LTJkMmMtNDVmOC04NDBkLTk5MmZlZWYxM2Y1YSJ9"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="link__text"
+                >
+                  Interact with Dashboard <span>&rarr;</span>
+                </a>
+              </div>
+            </div>
+            <div class="work__image-box">
+              <a
+                href="https://app.powerbi.com/view?r=eyJrIjoiNTJjNGZjN2QtMTIzZS00MjdiLWJmZWYtOThlMzcxYzZiNzhhIiwidCI6ImYyYjc1NDM3LTJkMmMtNDVmOC04NDBkLTk5MmZlZWYxM2Y1YSJ9"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open Customer Analysis Dashboard in Power BI"
+              >
+                <img
+                  src="./images/Dashboard1.png"
+                  width="1124"
+                  height="635"
+                  class="work__image"
+                  alt="Power BI Banking Customer Analysis dashboard showing marital status, loyalty tiers, and average credit limit by age"
+                  loading="lazy"
+                />
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Full Power BI Gallery CTA -->
+        <div class="work__more">
+          <p class="work__more-text">
+            Want to interact with the embedded reports directly on the page (including the Financial Overview &amp; Profit Margin dashboard)?
+          </p>
+          <a href="./PowerBI(EN).html" class="btn">View all Power BI dashboards &rarr;</a>
+        </div>
+
+        <div class="work__boxes">
+          <!-- New Project: PyAutoGUI-UI -->
+          <div class="work__box">
+            <div class="work__text">
+              <span class="work__tag">Python · Visual Automation</span>
+              <h3>PyAutoGUI-UI — Visual Automation with Excel &amp; CSV</h3>
+              <p>
+                <strong>Problem:</strong> Repetitive desktop workflows and manual data entry consume operational hours and increase human error.
+                <br />
+                <strong>Solution &amp; Insight:</strong> Cross-platform dark-theme desktop application built in Python and Tkinter to design, run, and export PyAutoGUI visual automations integrated directly with Excel spreadsheets and CSV files.
+              </p>
+              <ul class="work__list">
+                <li>Python</li>
+                <li>Tkinter</li>
+                <li>PyAutoGUI</li>
+                <li>Excel &amp; CSV</li>
+              </ul>
+              <div class="work__links">
+                <a
+                  href="https://github.com/ZakisKuniklo/PyAutoGUI-UI"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="link__text"
+                >
+                  View Repository <span>&rarr;</span>
+                </a>
+                <a
+                  href="https://github.com/ZakisKuniklo/PyAutoGUI-UI"
+                  title="View Source Code on GitHub"
+                  aria-label="PyAutoGUI-UI source code on GitHub"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img src="./images/github.svg" width="30" height="30" class="work__code" alt="" />
+                </a>
+              </div>
+            </div>
+            <div class="work__image-box">
+              <a
+                href="https://github.com/ZakisKuniklo/PyAutoGUI-UI"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open PyAutoGUI-UI repository on GitHub"
+              >
+                <img
+                  src="./images/pyautogui-ui.svg"
+                  width="1366"
+                  height="767"
+                  class="work__image"
+                  alt="PyAutoGUI-UI desktop visual automation builder interface in Python and Tkinter with Excel and CSV integration"
+                  loading="lazy"
+                />
+              </a>
+            </div>
+          </div>
+
+          <!-- Academic Project: Unicamp Capstone -->
+          <div class="work__box">
+            <div class="work__text">
+              <span class="work__tag">Academic Project · Unicamp Capstone</span>
+              <h3>Serious Game Prototype for Children with ADHD</h3>
+              <p>
+                Published study (SBC / WETIE) proposing a farm-themed serious game prototype designed for children with Attention Deficit Hyperactivity Disorder. Grounded in <em>User-Centered Design Sprint</em>, the <em>Experience, Dynamics and Artifacts (EDA) Framework</em>, and <em>Design Thinking</em> to deliver playful support for learning and organization challenges.
+              </p>
+              <ul class="work__list">
+                <li>RPG Maker VX Ace</li>
+                <li>Design Thinking</li>
+                <li>Design Sprint</li>
+                <li>SBC Publication</li>
+              </ul>
+              <div class="work__links">
+                <a
+                  href="https://sol.sbc.org.br/index.php/wetie/article/view/26437"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="link__text"
+                >
+                  Read Published Paper <span>&rarr;</span>
+                </a>
+              </div>
+            </div>
+            <div class="work__image-box">
+              <a
+                href="https://sol.sbc.org.br/index.php/wetie/article/view/26437"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Read SBC published paper on the ADHD serious game prototype"
+              >
+                <img
+                  src="./images/fazenda.png"
+                  width="721"
+                  height="481"
+                  class="work__image"
+                  alt="Farm map from the ADHD serious game prototype built in RPG Maker VX Ace"
+                  loading="lazy"
+                />
+              </a>
             </div>
           </div>
         </div>
@@ -139,24 +424,71 @@
         <h2>About</h2>
         <div class="about__content">
           <div class="about__text">
-            <!-- Replace the below paragraph with info about yourself -->
             <p>
-              Naturally curious and cooperative, I thrive on solving complex problems with creative approaches. My 
-              passion for tech stems from the constant challenge it provides, allowing me to continuously apply and 
-              sharpen these skills.
+              I hold a Bachelor’s Degree in Information Systems from the School of Technology at Unicamp and currently work as a <strong>Junior IT Analyst</strong> at Santa Ângela Construtora with a strong focus on <strong>Data Analysis and Business Intelligence</strong>. Day to day, I turn operational, commercial, and financial data into strategic Power BI and Excel dashboards powered by SQL queries, alongside automated workflows that streamline internal processes.
             </p>
             <p>
-              I’m a lifelong learner who believes that constant self-improvement—be it academic or personal—is essential. 
-              I make it a priority to carve out time in my routine for learning, always looking to both strengthen my 
-              current foundations and explore new tools and methodologies in the tech world.
+              Naturally curious and cooperative, I thrive on solving complex problems with creative approaches. I am a lifelong learner who carves out dedicated time to strengthen my foundations in data modeling, analytics, Python automation, and new tools that create measurable business value.
             </p>
-            <!-- Provide a link to your resume -->
-            <a href="./Joao Pedro Coelho de Sousa - English.pdf" target="_blank" class="btn">My resumé</a>
+            <div class="about__actions">
+              <a
+                href="./Joao Pedro Coelho de Sousa - English.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn"
+              >
+                My Resume (PDF)
+              </a>
+            </div>
           </div>
 
           <div class="about__photo-container">
-            <!-- Add a nice photo of yourself -->
-            <img class="about__photo" src="./images/Joao.jpeg" alt="" />
+            <img
+              class="about__photo"
+              src="./images/Joao.jpeg"
+              width="582"
+              height="582"
+              alt="Portrait photo of João Pedro Coelho de Sousa"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <div class="skills" aria-labelledby="skills-heading">
+          <h3 id="skills-heading" class="skills__heading">Technical Stack</h3>
+          <div class="skills__grid">
+            <div class="skills__group">
+              <h4 class="skills__title">Data &amp; Business Intelligence</h4>
+              <ul class="skills__items">
+                <li>Power BI</li>
+                <li>DAX</li>
+                <li>Power Query (M)</li>
+                <li>Advanced Excel</li>
+                <li>Data Modeling</li>
+                <li>Interactive Dashboards</li>
+              </ul>
+            </div>
+
+            <div class="skills__group">
+              <h4 class="skills__title">Languages &amp; Databases</h4>
+              <ul class="skills__items">
+                <li>SQL</li>
+                <li>Microsoft SQL Server</li>
+                <li>Python</li>
+                <li>HTML5 &amp; CSS3</li>
+                <li>JavaScript</li>
+              </ul>
+            </div>
+
+            <div class="skills__group">
+              <h4 class="skills__title">Automation &amp; Tools</h4>
+              <ul class="skills__items">
+                <li>PyAutoGUI</li>
+                <li>Tkinter</li>
+                <li>Excel / CSV Integration</li>
+                <li>Git &amp; GitHub</li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>
@@ -170,17 +502,27 @@
       <h2>Get in touch!</h2>
       <div class="contact__info">
         <p>
-          Looking for insights and analysis to drive your business strategy? 
-          Or perhaps you need a Power BI specialist to transform raw data and 
-          messy spreadsheets into interactive, easy-to-read dashboards? 
-          Whether you want to discuss a creative solution for a specific 
-          problem or just say hello, feel free to reach out. I will do my 
-          best to respond promptly. The fastest way to contact me is via 
-          phone or email:
+          I am open to <strong>Junior Data Analyst / BI Analyst</strong> opportunities as well as Business Intelligence, Power BI dashboarding, and reporting automation projects. Whether you want to discuss a role, a specific data challenge, or just say hello, feel free to reach out through your preferred channel:
         </p>
-        <!-- Replace the email with yours -->
-        <a href="mailto:joaopedro.coelhosousa1@gmail.com" class="btn">joaopedro.coelhosousa1@gmail.com</a>
-        <a href="https://wa.me/5511982283044" class="btn">+55 (11) 98228-3044</a>
+        <div class="contact__actions">
+          <a href="mailto:joaopedro.coelhosousa1@gmail.com" class="btn">joaopedro.coelhosousa1@gmail.com</a>
+          <a
+            href="https://wa.me/5511982283044"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn"
+          >
+            +55 (11) 98228-3044
+          </a>
+          <a
+            href="https://www.linkedin.com/in/jo%C3%A3o-pedro-coelho-de-sousa"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn"
+          >
+            LinkedIn
+          </a>
+        </div>
       </div>
     </div>
   </section>
@@ -189,29 +531,40 @@
 
   <footer role="contentinfo" class="footer">
     <div class="row">
-      <!-- Update the links to point to your accounts -->
       <ul class="footer__social-links">
         <li class="footer__social-link-item">
-          <a href="https://github.com/ZakisKuniklo" title="Link to Github Profile">
-            <img src="./images/github.svg" class="footer__social-image" alt="Github">
+          <a
+            href="https://github.com/ZakisKuniklo"
+            title="GitHub Profile"
+            aria-label="João Pedro's GitHub Profile"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img src="./images/github.svg" width="40" height="40" class="footer__social-image" alt="" />
           </a>
         </li>
         <li class="footer__social-link-item">
-          <a href="https://www.linkedin.com/in/joão-pedro-coelho-de-sousa?utm_source=share_via&utm_content=profile&utm_medium=member_android">
-            <img src="./images/linkedin.svg" title="Link to Linkedin Profile" class="footer__social-image" alt="Linkedin">
+          <a
+            href="https://www.linkedin.com/in/jo%C3%A3o-pedro-coelho-de-sousa"
+            title="LinkedIn Profile"
+            aria-label="João Pedro's LinkedIn Profile"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img src="./images/linkedin.svg" width="40" height="40" class="footer__social-image" alt="" />
           </a>
         </li>
       </ul>
 
-      <!-- If you give me some credit by keeping the below paragraph, will be huge for me 😊 Thanks. -->
       <p>
-        &copy; 2020 - Template designed & developed by <a href="https://nisar.dev" class="link">Nisar</a>.
+        &copy; 2026 João Pedro Coelho de Sousa &middot; Base template by
+        <a href="https://nisar.dev" target="_blank" rel="noopener noreferrer" class="link">Nisar</a>.
       </p>
     </div>
   </footer>
 
-  <a href="#top" class="back-to-top" title="Back to Top">
-    <img src="./images/arrow-up.svg" alt="Back to Top" class="back-to-top__image"/>
+  <a href="#top" class="back-to-top" title="Back to Top" aria-label="Back to Top">
+    <img src="./images/arrow-up.svg" width="36" height="36" alt="" class="back-to-top__image" />
   </a>
   <script src="./index.js"></script>
 </body>
