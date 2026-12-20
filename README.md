@@ -20,6 +20,7 @@ Tenho perfil colaborativo, curioso e orientado à resolução criativa de proble
 
 - **Dashboards em Power BI:** Faturas e Inadimplência (Construtora), Dashboard de RH (Headcount e Engajamento), Análise de Clientes Bancários (Crédito e Fidelidade) e Balanço Geral e Margem de Lucro.
 - **PyAutoGUI-UI:** Aplicação desktop em Python e Tkinter para criação, execução e exportação de automações visuais integradas a Excel e CSV ([repositório](https://github.com/ZakisKuniklo/PyAutoGUI-UI)).
+- **Template SDD — Vibe Code Sensato:** Metodologia e template open-source de *Specification-Driven Development (SDD)* com agentes de IA, `AGENTS.md`, chats isolados por papel e 9 skills reutilizáveis ([repositório](https://github.com/ZakisKuniklo/template-sdd-vibe-code-sensato)).
 - **Protótipo de Jogo Sério para Crianças com TDAH (TCC Unicamp):** Trabalho publicado na SBC / WETIE ([artigo](https://sol.sbc.org.br/index.php/wetie/article/view/26437)).
 
 ## Créditos
